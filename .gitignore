@@ -1,0 +1,69 @@
+# ---------------------------------------------------------------
+# SUPER MULTICART ENTERTAINMENT SYSTEM
+# ---------------------------------------------------------------
+
+# --- Build output ----------------------------------------------
+# Created by INSTALL.bat / PyInstaller. Ship the exe via GitHub
+# Releases rather than the repo - it's ~15MB and built per machine.
+dist/
+build/tmp/
+build/*.toc
+build/gameLoader/
+
+# --- Python environments ---------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- Python bytecode / caches ----------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Packaging artifacts ---------------------------------------
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- Generated launcher ----------------------------------------
+# install.sh writes this on the user's machine.
+/smes
+
+# --- Runtime data ----------------------------------------------
+# Cover-art cache, monitor logs, and per-machine install state.
+.gameloader_cache/
+*.log
+settings.conf
+trusted_app.sha256
+
+# --- Editors / IDEs --------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# --- OS cruft ---------------------------------------------------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Always keep -------------------------------------------------
+!build/gameLoader.spec
+!assets/fonts/*.ttf
+!assets/fonts/OFL.txt
